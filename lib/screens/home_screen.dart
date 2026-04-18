@@ -1,5 +1,4 @@
 import 'package:bmi/data/bmi_user.dart';
-import 'package:bmi/screens/result_screen_bmi.dart';
 import 'package:bmi/widgets/custom_app_bar.dart';
 import 'package:bmi/widgets/gender_select_widget.dart';
 import 'package:bmi/widgets/user_info_widget.dart';
@@ -167,9 +166,7 @@ class _HomeScreenState extends State<HomeScreen> {
             weight: weight,
             age: age,
           );
-          Navigator.of(
-            context,
-          ).pushNamed(ResultBmiScreen.routeName, arguments: user);
+          
         },
         child: Text(
           "Calculate",
