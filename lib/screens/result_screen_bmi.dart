@@ -3,7 +3,7 @@ import 'package:bmi/widgets/custom_app_bar.dart';
 import 'package:flutter/material.dart';
 
 class ResultBmiScreen extends StatelessWidget {
-  ResultBmiScreen({super.key});
+  const ResultBmiScreen({super.key});
   static String routeName = "ResultScreenBmi";
   @override
   Widget build(BuildContext context) {

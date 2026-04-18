@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class UserInfoWidget extends StatelessWidget {
-  UserInfoWidget({
+  const UserInfoWidget({
     super.key,
     required this.userInfoText,
     required this.userInfoValue,
@@ -10,12 +10,12 @@ class UserInfoWidget extends StatelessWidget {
     this.onPressedAdd,
     this.onPressedRemove,
   });
-  String userInfoText;
-  int userInfoValue;
-  void Function()? onPressedAdd;
-  void Function()? onPressedRemove;
-  String hero1;
-  String hero2;
+  final String userInfoText;
+  final int userInfoValue;
+  final void Function()? onPressedAdd;
+  final void Function()? onPressedRemove;
+  final String hero1;
+  final String hero2;
 
   @override
   Widget build(BuildContext context) {

@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 
 class GenderSelectWidget extends StatelessWidget {
-  GenderSelectWidget({
+  const GenderSelectWidget({
     super.key,
     required this.imagePathPng,
     required this.genderText,
     required this.isSelected,
     this.onTap,
   });
-  String imagePathPng;
-  String genderText;
-  void Function()? onTap;
-  bool isSelected;
+  final String imagePathPng;
+  final String genderText;
+  final void Function()? onTap;
+  final bool isSelected;
   @override
   Widget build(BuildContext context) {
     return Expanded(

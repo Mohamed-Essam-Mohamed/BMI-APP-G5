@@ -1,5 +1,3 @@
-import 'dart:math';
-
 import 'package:bmi/data/bmi_user.dart';
 import 'package:bmi/screens/result_screen_bmi.dart';
 import 'package:bmi/widgets/custom_app_bar.dart';
@@ -8,7 +6,7 @@ import 'package:bmi/widgets/user_info_widget.dart';
 import 'package:flutter/material.dart';
 
 class HomeScreen extends StatefulWidget {
-  HomeScreen({super.key});
+  const HomeScreen({super.key});
 
   static String routeName = "HomeScreen";
 
@@ -163,22 +161,12 @@ class _HomeScreenState extends State<HomeScreen> {
         color: Color(0xffE83D67),
         padding: EdgeInsets.all(30),
         onPressed: () {
-          // double calculateBmi = weight / pow(height / 100, 2);
-          // print("Gender $isMale");
-          // print("Height $height");
-          // print("Weight $weight");
-          // print("Age $age");
           var user = BmiUser(
             isMale: isMale,
             height: height,
             weight: weight,
             age: age,
           );
-          // Navigator.of(context).push(
-          //   MaterialPageRoute(
-          //     builder: (context) => ResultScreenBmi(bmiUser: user),
-          //   ),
-          // );
           Navigator.of(
             context,
           ).pushNamed(ResultBmiScreen.routeName, arguments: user);
