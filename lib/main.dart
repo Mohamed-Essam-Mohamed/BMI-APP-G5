@@ -1,5 +1,4 @@
 import 'package:bmi/screens/home_screen.dart';
-import 'package:bmi/screens/result_screen_bmi.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -16,7 +15,6 @@ class BMIApp extends StatelessWidget {
       initialRoute: HomeScreen.routeName,
       routes: {
         HomeScreen.routeName: (context) => HomeScreen(),
-        ResultBmiScreen.routeName: (context) => ResultBmiScreen(),
       },
     );
   }
