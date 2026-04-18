@@ -5,6 +5,11 @@ import 'package:flutter/material.dart';
 void main() {
   runApp(BMIApp());
 }
+int counter = 0;
+void incrementCounter() {
+  counter++;
+  print('Counter: $counter');
+}
 
 class BMIApp extends StatelessWidget {
   const BMIApp({super.key});
